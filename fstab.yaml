@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/idsergiu/accs-stage-shopper-mcp/
+    type: markup
+
+folders:
+  /products/: /products/default
